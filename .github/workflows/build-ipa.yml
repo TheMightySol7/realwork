@@ -220,6 +220,11 @@ jobs:
               query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k != "dl"]
               query.append(("dl", "1"))
               url = urlunsplit(parts._replace(netloc="dl.dropboxusercontent.com", query=urlencode(query)))
+          elif parts.scheme == "https" and parts.hostname in {"drive.google.com", "docs.google.com", "drive.usercontent.google.com"}:
+              import re
+              m = re.search(r"/file/d/([\w-]+)", parts.path) or re.search(r"[?&]id=([\w-]+)", "?" + parts.query)
+              if m:
+                  url = "https://drive.usercontent.google.com/download?id=" + m.group(1) + "&export=download&confirm=t"
           print(url)
           PY
           )"
