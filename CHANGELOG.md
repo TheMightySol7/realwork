@@ -28,6 +28,33 @@
 * 앨범·아티스트 아트워크 로딩 속도 개선 및 잔상 완화 ([#187](https://github.com/oneulddu/Retrine/issues/187)) ([2d7f24d](https://github.com/oneulddu/Retrine/commit/2d7f24d804c2f0bd2a945819e4928458ab8ed22a)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
 * 재생 화면 배경 캡처·시간 숫자 재렌더링 절감 ([#188](https://github.com/oneulddu/Retrine/issues/188), [#190](https://github.com/oneulddu/Retrine/issues/190)) ([e17894c](https://github.com/oneulddu/Retrine/commit/e17894c26c25be31349e9bc9da99af8c8c057c77))
 
+<!-- en -->
+**English**
+
+### Fixes
+
+* Removed background color artifacts when only suggested terms remain in search autocomplete ([b3e7650](https://github.com/oneulddu/Retrine/commit/b3e7650ffda9396e264d05ef535375de3932bc5c))
+* Added an option to display the album name next to the artist in the song context menu ([#175](https://github.com/oneulddu/Retrine/issues/175)) ([3068d82](https://github.com/oneulddu/Retrine/commit/3068d82f5e7607902cea5a381b39a00f90c023d9)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Removed screen ghosting on album and playlist screens during back button transitions. ([#185](https://github.com/oneulddu/Retrine/issues/185)) ([695bd0a](https://github.com/oneulddu/Retrine/commit/695bd0a46ea73b23659f0db2de129db097332ca9)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Adjusted the lyrics clock reference time outside the display callback ([9f32811](https://github.com/oneulddu/Retrine/commit/9f32811ab1c4c714d3c13d1927bcd888888c885c))
+* Fixed library header alignment and scroll overlap for long album titles ([#183](https://github.com/oneulddu/Retrine/issues/183)) ([ec13f75](https://github.com/oneulddu/Retrine/commit/ec13f75e65d188091a7d9afd586f842b3d67eed7)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Fixed vertical cover, bottom background color, and framing on the album page ([#187](https://github.com/oneulddu/Retrine/issues/187)) ([c27300d](https://github.com/oneulddu/Retrine/commit/c27300d1657906caff0ccea17afa4e43a7ab26f7)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Adjusted album and artist hero fade, framing, and bottom color ([#186](https://github.com/oneulddu/Retrine/issues/186)) ([14a683f](https://github.com/oneulddu/Retrine/commit/14a683f97062f89b7bdb6ce5fb335757dfa44a91)), closes [#187](https://github.com/oneulddu/Retrine/issues/187) [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Added batch lyrics translation for albums and playlists ([#127](https://github.com/oneulddu/Retrine/issues/127)) ([52dcb40](https://github.com/oneulddu/Retrine/commit/52dcb4011bf43f5fdfdbdd8091cc42d6a35bae96)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Fixed player regressions when skipping tracks on the lock screen and returning to the foreground. ([#187](https://github.com/oneulddu/Retrine/issues/187)) ([1a6eb6d](https://github.com/oneulddu/Retrine/commit/1a6eb6d14e3e0b68c12c7243f538aec604913935)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Support for customizing redesigned album and playlist ⋯ menus ([#127](https://github.com/oneulddu/Retrine/issues/127)) ([d849fe3](https://github.com/oneulddu/Retrine/commit/d849fe3e5a2f7814b19e62aa97c5cc3db289cffb)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Redesigned podcast page layout; fixed play button and tab blur ([#189](https://github.com/oneulddu/Retrine/issues/189)) ([9c542a8](https://github.com/oneulddu/Retrine/commit/9c542a82fbde5a93ea7876aec5c701fd296647ad)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Foreground cellular lyrics cooldown, thermal gating, and recovery storm mitigation. ([#178](https://github.com/oneulddu/Retrine/issues/178)) ([5f23a71](https://github.com/oneulddu/Retrine/commit/5f23a71b375218dfddc26ee677c1ea672d419dc8)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Added support for placing individual Spotify options in player menu settings ([#177](https://github.com/oneulddu/Retrine/issues/177)) ([8cd353a](https://github.com/oneulddu/Retrine/commit/8cd353a83a5f061490265f45bf09508cd38fbcc7)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Corrected cover safe area invalidation and realignment before activation ([#187](https://github.com/oneulddu/Retrine/issues/187)) ([de777c0](https://github.com/oneulddu/Retrine/commit/de777c0b203bcb223161eceaa112c2532f75b085))
+
+### Performance
+
+* Removed duplicate queries for lyrics, motion, Live Activities, covers, and AI storage ([0374158](https://github.com/oneulddu/Retrine/commit/0374158230bae9a43a78380e9d51beffbad8ac83))
+* Improved display clock stopping for background lyrics and Rive ([#188](https://github.com/oneulddu/Retrine/issues/188)) ([ef6dbfb](https://github.com/oneulddu/Retrine/commit/ef6dbfb931a7c5ea64cb61860092663b72c7d043)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Improved loading speed and reduced ghosting for album and artist artwork. ([#187](https://github.com/oneulddu/Retrine/issues/187)) ([2d7f24d](https://github.com/oneulddu/Retrine/commit/2d7f24d804c2f0bd2a945819e4928458ab8ed22a)), closes [#169](https://github.com/oneulddu/Retrine/issues/169)
+* Reduced re-rendering of playback screen background capture and time digits ([#188](https://github.com/oneulddu/Retrine/issues/188), [#190](https://github.com/oneulddu/Retrine/issues/190)) ([e17894c](https://github.com/oneulddu/Retrine/commit/e17894c26c25be31349e9bc9da99af8c8c057c77))
+
 ## [1.0.2-beta.1](https://github.com/oneulddu/Retrine/compare/v1.0.1...v1.0.2-beta.1) (2026-12-12)
 
 
