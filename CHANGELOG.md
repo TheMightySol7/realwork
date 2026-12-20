@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.0.4-beta.2](https://github.com/oneulddu/Retrine/compare/v1.0.4-beta.1...v1.0.4-beta.2) (2026-12-20)
+
+
+### Fixes
+
+* 설치 후 CoreDevice 델타 캐시와 임시 서명 IPA 정리 ([fc105dd](https://github.com/oneulddu/Retrine/commit/fc105dd7d4a428bb810d98974bb878be5854aed2))
+
+<!-- en -->
+**English**
+
+### Fixes
+
+* Clean up CoreDevice delta cache and temporary signed IPAs after installation ([fc105dd](https://github.com/oneulddu/Retrine/commit/fc105dd7d4a428bb810d98974bb878be5854aed2))
+
 ## [1.0.4-beta.1](https://github.com/oneulddu/Retrine/compare/v1.0.3...v1.0.4-beta.1) (2026-12-20)
 
 
